@@ -76,10 +76,11 @@ Transmitir esta idea en las ERS----» Todos.
 
 PROXIMA REUNIÓN
 
-28 de Septiembre
+## 28 de Septiembre
 
 
-Daily #04 | Daniela, Martín, David, Daniel, Iohana.
+### Daily #04 | Daniela, Martín, David, Daniel, Iohana.
+
 Tiempo dedicado: 15 min
 
 MINUTA
