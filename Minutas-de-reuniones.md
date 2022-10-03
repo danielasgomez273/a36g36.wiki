@@ -2,19 +2,74 @@
 ## 24 de Septiembre de 2022
 
 ### Sprint Planning | Daniela, Iohana, Maximiliano, Martín, Luciano, Daniel, David, Yackeline
-### Tiempo dedicado: 2 horas
+Tiempo dedicado: 2 horas
 
 
-### MINUTA
+MINUTA
 
-### Devolución de propuestas de proyecto: aportamos ideas y las compartimos con el resto del grupo, para comenzar a dar forma a la aplicación. 
-### Trabajo en equipo: compartiremos minutas y documentación a través de DRIVE.
-### Reuniones: en principio, sprint planning/retrospective los fines de semana (preferentemente el sábado) y dailys de lunes a viernes a las 22:00 hs. 
+Devolución de propuestas de proyecto: aportamos ideas y las compartimos con el resto del grupo, para comenzar a dar forma a la aplicación. 
+Trabajo en equipo: compartiremos minutas y documentación a través de DRIVE.
+Reuniones: en principio, sprint planning/retrospective los fines de semana (preferentemente el sábado) y dailys de lunes a viernes a las 22:00 hs. 
 
-### PENDIENTES
-### Dar permisos de edición a la carpeta de DRIVE----» Daniela 
-### Investigar aplicaciones similares disponibles en el mercado ----» Todos 
+PENDIENTES
+Dar permisos de edición a la carpeta de DRIVE----» Daniela 
+Investigar aplicaciones similares disponibles en el mercado ----» Todos 
 
-### PROXIMA REUNIÓN
-### 25 de Septiembre
+PROXIMA REUNIÓN
+25 de Septiembre
+
+# Dailys    
+## 25 de Septiembre de 2022
+
+### Daily #01 | Daniela, Martín y David 
+Tiempo dedicado: 15 min
+
+MINUTA
+
+IEEE830: completar nombre en el espacio de roles y usar comentarios de docs para generar feedback.  
+One Drop: discutimos el enfoque del proyecto y surgieron dudas sobre los requerimientos del cliente, por lo que decidimos terminar de definir los detalles en la siguiente reunión, cuando contáramos con la participación de más integrantes del grupo.
+
+PENDIENTES
+Terminar de definir los requerimientos del software----» Todos 
+Buscar hostings para alojar el proyecto ----» Todos 
+
+PROXIMA REUNIÓN
+26 de Septiembre
+
+26 de Septiembre de 2022
+
+Daily #02 | Daniela, Martín, David, Daniel
+Tiempo dedicado: 15 min
+
+MINUTA
+
+IEEE830: continuar editando el documento entre todos, usar los documentos compartidos para guiarse. 
+One Drop: volvimos a discutir el enfoque del proyecto y pero el número de participantes de la reunión no permite avanzar con la definición de los detalles.
+
+PENDIENTES
+Armar una propuesta de negocio para presentar al grupo----» Todos. 
+Buscar hostings para alojar el proyecto ----» Todos 
+
+PROXIMA REUNIÓN
+27 de Septiembre
+
+
+## 27 de Septiembre de 2022
+
+### Daily #03 | Daniela, Martín, David, Daniel
+Tiempo dedicado: 15 min
+
+MINUTA
+
+One Drop: pudimos definir nuestra idea de negocio. 
+
+Nuestro cliente - un prestador de salud privado - nos ha encargado el desarrollo de la aplicación - OneDrop - para su servicio de diabetología. Los pacientes diabéticos, se presentan como un reto en la atención médica, ya que requieren un monitoreo y seguimiento regular por parte de los médicos tratantes. A su vez, tienen un mayor riesgo de presentar comorbilidades y descompensaciones, que no detectadas a tiempo pueden traducirse en un aumento del tiempo de hospitalización y mayor número de reingresos hospitalarios, que significan para nuestro cliente una disminución de sus ganancias. La aplicación permitirá a los pacientes responder un cuestionario de salud e ingresar sus registros diarios de glucosa en sangre, que permitirá perfilarlos según su nivel de riesgo y detectar futuras necesidades de atención médica. Esta información podrá ser utilizada por nuestro cliente para explotar oportunidades de negocio, ofreciendo de manera oportuna circuitos médicos de atención preferencial.
+
+PENDIENTES
+Transmitir esta idea en las ERS----» Todos. 
+
+PROXIMA REUNIÓN
+28 de Septiembre
+
+
 
