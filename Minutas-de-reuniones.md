@@ -147,3 +147,21 @@ Repositorio grupal----» Subir cada uno se parte
 PRÓXIMA REUNIÓN
 03 de Octubre 
 
+
+## 03 de Octubre de 2022 ##
+
+### Daily #08 | Daniela, Martín, Daniel, David, Iohana
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Division de tareas
+Repositorio grupal: Ejemplo en vivo de utilizacion de repositorio
+Historias de usuario: Resolucion de detalles de tareas
+
+PENDIENTES
+Repositorio grupal----» Subir cada uno se parte
+
+PRÓXIMA REUNIÓN
+04 de Octubre 
+
