@@ -98,7 +98,7 @@ PRÓXIMA REUNIÓN
 
 ## 29 de Septiembre de 2022 ##
 
-###Daily #05 | Daniela, Martín, David, Daniel, Iohana, Maximiliano, Yackelina, Marianela
+### Daily #05 | Daniela, Martín, David, Daniel, Iohana, Maximiliano, Yackelina, Marianela
 Tiempo dedicado: 15 min
 
 MINUTA
