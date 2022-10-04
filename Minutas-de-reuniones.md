@@ -96,3 +96,54 @@ PRÓXIMA REUNIÓN
 
 29 de Septiembre
 
+##29 de Septiembre de 2022##
+
+###Daily #05 | Daniela, Martín, David, Daniel, Iohana, Maximiliano, Yackelina, Marianela
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Historias de usuario: revisamos lo trabajado, hicimos correcciones y seleccionamos la lista definitiva.
+Tareas: decidimos seguir trabajando en los mismos grupos y generar las tareas que se desprenden de las US seleccionadas. 
+
+PENDIENTES
+TK de las US del paciente ----» David, Iohana, Martín y Yackelina. 
+TK de las US del prestador de salud ----» Daniela, Maximiliano, Daniel y Marianela.
+Mapa del sitio ----» lo discutimos en la próxima reunión.  
+
+PRÓXIMA REUNIÓN
+01 de Octubre
+ 
+## 01 de Octubre de 2022 ##
+
+### Daily #06 | Daniela, Martín, Maximiliano, Iohana, David
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Mapa del sitio: definimos que el inicio de sesión del cliente y del usuario sea en la misma página; cada uno tendrá que colocar su email y contraseña e ingresará a la app, que le mostrará distintos perfiles (prestador de salud o cliente) según sus permisos. 
+
+PENDIENTES
+Releer el IEEE830----» Todos !!
+Mapa del sitio ----» Votar y elegimos una de las propuestas.  
+
+PRÓXIMA REUNIÓN
+02 de Octubre
+
+## 02 de Octubre de 2022 ##
+
+### Daily #07 | Daniela, Martín, Maximiliano
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Mapa del sitio: hicimos las últimas correcciones. 
+IEEE830: hicimos las últimas correcciones. 
+Repositorio grupal: subiremos lo trabajado entre todos, ver la división de tareas que pasa Daniela. 
+
+PENDIENTES
+Repositorio grupal----» Subir cada uno se parte
+
+PRÓXIMA REUNIÓN
+03 de Octubre 
+
