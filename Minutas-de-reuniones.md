@@ -7,14 +7,14 @@ Tiempo dedicado: 2 horas
 
 MINUTA
 
-Devolución de propuestas de proyecto: aportamos ideas y las compartimos con el resto del grupo, para comenzar a dar forma a la aplicación. 
-Trabajo en equipo: compartiremos minutas y documentación a través de DRIVE.
-Reuniones: en principio, sprint planning/retrospective los fines de semana (preferentemente el sábado) y dailys de lunes a viernes a las 22:00 hs. 
+* Devolución de propuestas de proyecto: aportamos ideas y las compartimos con el resto del grupo, para comenzar a dar forma a la aplicación. 
+* Trabajo en equipo: compartiremos minutas y documentación a través de DRIVE.
+* Reuniones: en principio, sprint planning/retrospective los fines de semana (preferentemente el sábado) y dailys de lunes a viernes a las 22:00 hs. 
 
 PENDIENTES
 
-Dar permisos de edición a la carpeta de DRIVE----» Daniela 
-Investigar aplicaciones similares disponibles en el mercado ----» Todos 
+* Dar permisos de edición a la carpeta de DRIVE----» Daniela 
+* Investigar aplicaciones similares disponibles en el mercado ----» Todos 
 
 PROXIMA REUNIÓN
 
@@ -28,31 +28,32 @@ Tiempo dedicado: 15 min
 
 MINUTA
 
-IEEE830: completar nombre en el espacio de roles y usar comentarios de docs para generar feedback.  
-One Drop: discutimos el enfoque del proyecto y surgieron dudas sobre los requerimientos del cliente, por lo que decidimos terminar de definir los detalles en la siguiente reunión, cuando contáramos con la participación de más integrantes del grupo.
+* IEEE830: completar nombre en el espacio de roles y usar comentarios de docs para generar feedback.  
+* One Drop: discutimos el enfoque del proyecto y surgieron dudas sobre los requerimientos del cliente, por lo que decidimos terminar de definir los detalles en la siguiente reunión, cuando contáramos con la participación de más integrantes del grupo.
 
 PENDIENTES
 
-Terminar de definir los requerimientos del software----» Todos 
-Buscar hostings para alojar el proyecto ----» Todos 
+* Terminar de definir los requerimientos del software----» Todos 
+* Buscar hostings para alojar el proyecto ----» Todos 
 
 PROXIMA REUNIÓN
+
 26 de Septiembre
 
-26 de Septiembre de 2022
+## 26 de Septiembre de 2022
 
-Daily #02 | Daniela, Martín, David, Daniel
+### Daily #02 | Daniela, Martín, David, Daniel
 Tiempo dedicado: 15 min
 
 MINUTA
 
-IEEE830: continuar editando el documento entre todos, usar los documentos compartidos para guiarse. 
-One Drop: volvimos a discutir el enfoque del proyecto y pero el número de participantes de la reunión no permite avanzar con la definición de los detalles.
+* IEEE830: continuar editando el documento entre todos, usar los documentos compartidos para guiarse. 
+* One Drop: volvimos a discutir el enfoque del proyecto y pero el número de participantes de la reunión no permite avanzar con la definición de los detalles.
 
 PENDIENTES
 
-Armar una propuesta de negocio para presentar al grupo----» Todos. 
-Buscar hostings para alojar el proyecto ----» Todos 
+* Armar una propuesta de negocio para presentar al grupo----» Todos. 
+* Buscar hostings para alojar el proyecto ----» Todos 
 
 PROXIMA REUNIÓN
 
@@ -66,13 +67,13 @@ Tiempo dedicado: 15 min
 
 MINUTA
 
-One Drop: pudimos definir nuestra idea de negocio. 
+* One Drop: pudimos definir nuestra idea de negocio. 
 
 Nuestro cliente - un prestador de salud privado - nos ha encargado el desarrollo de la aplicación - OneDrop - para su servicio de diabetología. Los pacientes diabéticos, se presentan como un reto en la atención médica, ya que requieren un monitoreo y seguimiento regular por parte de los médicos tratantes. A su vez, tienen un mayor riesgo de presentar comorbilidades y descompensaciones, que no detectadas a tiempo pueden traducirse en un aumento del tiempo de hospitalización y mayor número de reingresos hospitalarios, que significan para nuestro cliente una disminución de sus ganancias. La aplicación permitirá a los pacientes responder un cuestionario de salud e ingresar sus registros diarios de glucosa en sangre, que permitirá perfilarlos según su nivel de riesgo y detectar futuras necesidades de atención médica. Esta información podrá ser utilizada por nuestro cliente para explotar oportunidades de negocio, ofreciendo de manera oportuna circuitos médicos de atención preferencial.
 
 PENDIENTES
 
-Transmitir esta idea en las ERS----» Todos. 
+* Transmitir esta idea en las ERS----» Todos. 
 
 PROXIMA REUNIÓN
 
@@ -85,12 +86,12 @@ Tiempo dedicado: 15 min
 
 MINUTA
 
-Historias de usuario: discutimos las ideas generales de las US necesarias según los requerimientos definidos y definimos trabajar en dos grupos.
+* Historias de usuario: discutimos las ideas generales de las US necesarias según los requerimientos definidos y definimos trabajar en dos grupos.
 
 PENDIENTES
 
-Historias de usuario del paciente ----» David, Iohana y Martín. 
-Historias de usuario del prestador de salud ----» Daniela, Maximiliano y Daniel.  
+* Historias de usuario del paciente ----» David, Iohana y Martín. 
+* Historias de usuario del prestador de salud ----» Daniela, Maximiliano y Daniel.  
 
 PRÓXIMA REUNIÓN
 
@@ -103,15 +104,17 @@ Tiempo dedicado: 15 min
 
 MINUTA
 
-Historias de usuario: revisamos lo trabajado, hicimos correcciones y seleccionamos la lista definitiva.
-Tareas: decidimos seguir trabajando en los mismos grupos y generar las tareas que se desprenden de las US seleccionadas. 
+* Historias de usuario: revisamos lo trabajado, hicimos correcciones y seleccionamos la lista definitiva.
+* Tareas: decidimos seguir trabajando en los mismos grupos y generar las tareas que se desprenden de las US seleccionadas. 
 
 PENDIENTES
-TK de las US del paciente ----» David, Iohana, Martín y Yackelina. 
-TK de las US del prestador de salud ----» Daniela, Maximiliano, Daniel y Marianela.
-Mapa del sitio ----» lo discutimos en la próxima reunión.  
+
+* TK de las US del paciente ----» David, Iohana, Martín y Yackelina. 
+* TK de las US del prestador de salud ----» Daniela, Maximiliano, Daniel y Marianela.
+* Mapa del sitio ----» lo discutimos en la próxima reunión.  
 
 PRÓXIMA REUNIÓN
+
 01 de Octubre
  
 ## 01 de Octubre de 2022 ##
@@ -121,13 +124,14 @@ Tiempo dedicado: 15 min
 
 MINUTA
 
-Mapa del sitio: definimos que el inicio de sesión del cliente y del usuario sea en la misma página; cada uno tendrá que colocar su email y contraseña e ingresará a la app, que le mostrará distintos perfiles (prestador de salud o cliente) según sus permisos. 
+* Mapa del sitio: definimos que el inicio de sesión del cliente y del usuario sea en la misma página; cada uno tendrá que colocar su email y contraseña e ingresará a la app, que le mostrará distintos perfiles (prestador de salud o cliente) según sus permisos. 
 
 PENDIENTES
-Releer el IEEE830----» Todos !!
-Mapa del sitio ----» Votar y elegimos una de las propuestas.  
+* Releer el IEEE830----» Todos !!
+* Mapa del sitio ----» Votar y elegimos una de las propuestas.  
 
 PRÓXIMA REUNIÓN
+
 02 de Octubre
 
 ## 02 de Octubre de 2022 ##
@@ -137,16 +141,17 @@ Tiempo dedicado: 15 min
 
 MINUTA
 
-Mapa del sitio: hicimos las últimas correcciones. 
-IEEE830: hicimos las últimas correcciones. 
-Repositorio grupal: subiremos lo trabajado entre todos, ver la división de tareas que pasa Daniela. 
+* Mapa del sitio: hicimos las últimas correcciones. 
+* IEEE830: hicimos las últimas correcciones. 
+* Repositorio grupal: subiremos lo trabajado entre todos, ver la división de tareas que pasa Daniela. 
 
 PENDIENTES
-Repositorio grupal----» Subir cada uno se parte
+
+* Repositorio grupal----» Subir cada uno se parte
 
 PRÓXIMA REUNIÓN
-03 de Octubre 
 
+03 de Octubre 
 
 ## 03 de Octubre de 2022 ##
 
@@ -155,13 +160,15 @@ Tiempo dedicado: 15 min
 
 MINUTA
 
-Division de tareas
-Repositorio grupal: Ejemplo en vivo de utilizacion de repositorio
-Historias de usuario: Resolucion de detalles de tareas
+* División de tareas
+* Repositorio grupal: Ejemplo en vivo de utilización de repositorio
+* Historias de usuario: Resolución de detalles de tareas
 
 PENDIENTES
-Repositorio grupal----» Subir cada uno se parte
+
+* Repositorio grupal----» Subir cada uno se parte
 
 PRÓXIMA REUNIÓN
+
 04 de Octubre 
 
