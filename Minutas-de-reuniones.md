@@ -186,9 +186,9 @@ MINUTA
 Trabajo en equipo: decidimos replantear la manera de trabajar, ya que la mitad del equipo no se conecta a las reuniones y no participa en el repositorio grupal. 
 
 PENDIENTES
-*Crear doodle ----» Daniela 
-*Responder el doodle para definir día/hora de sprint retrospective ----» Todos.
-*Compartir demos del sitio  ----» Todos.
+* Crear doodle ----» Daniela 
+* Responder el doodle para definir día/hora de sprint retrospective ----» Todos.
+* Compartir demos del sitio  ----» Todos.
 
 PRÓXIMA REUNIÓN
 05 de Octubre
