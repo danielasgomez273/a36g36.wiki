@@ -192,3 +192,23 @@ PENDIENTES
 
 PRÓXIMA REUNIÓN
 05 de Octubre
+
+## 05 de Octubre de 2022 ##
+
+### Daily #10 | Daniela, Martín, David, Ihoana
+Tiempo dedicado: 15 min
+
+MINUTA
+
+* OneDrop: decidimos avanzar con la demo de David. 
+* Trabajo en equipo: decidimos trabajar en Replit para pulir la estructura y que el equipo de Front-end continue el trabajo en el repositorio grupal.
+* BBDD: El equipo de BBDD comenzará a trabajar en el modelo relacional, y terminaremos de definirlo en una reunión grupal con todos los integrantes activos.
+
+PENDIENTES
+* Crear repo en Replit----» Daniela 
+* Mejorar la estructura de la demo ----» David, Daniela (+ Martin y Maximiliano como backup)
+* Modelo relacional BBDD ----» Martín, Maximiliano
+* Asignación de issues en GitHub----» Daniela 
+
+PRÓXIMA REUNIÓN
+06 de Octubre
