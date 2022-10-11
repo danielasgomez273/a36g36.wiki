@@ -179,16 +179,16 @@ Tiempo dedicado: 15 min
 
 MINUTA
 
-Sprint O: fueron reasignados las issues pendientes, y ya se encuentran cargadas.
-IEEE830: quedó subido el PDF y, aunque hay un error en la visualización del índice, decidimos que no es prioritario solucionarlo ahora. 
-Sprint 1: es necesario hacer la sprint retrospective, para detectar oportunidades de mejora, y la sprint planning, que quedan pendientes para más adelante durante esta semana. 
-OneDrop: acordamos compartir demos por el grupo de whatsapp, que serán sometidas a votación mañana.
+* Sprint O: fueron reasignados las issues pendientes, y ya se encuentran cargadas.
+* IEEE830: quedó subido el PDF y, aunque hay un error en la visualización del índice, decidimos que no es prioritario solucionarlo ahora. 
+* Sprint 1: es necesario hacer la sprint retrospective, para detectar oportunidades de mejora, y la sprint planning, que quedan pendientes para más adelante durante esta semana. 
+* OneDrop: acordamos compartir demos por el grupo de whatsapp, que serán sometidas a votación mañana.
 Trabajo en equipo: decidimos replantear la manera de trabajar, ya que la mitad del equipo no se conecta a las reuniones y no participa en el repositorio grupal. 
 
 PENDIENTES
-Crear doodle ----» Daniela 
-Responder el doodle para definir día/hora de sprint retrospective ----» Todos.
-Compartir demos del sitio  ----» Todos.
+*Crear doodle ----» Daniela 
+*Responder el doodle para definir día/hora de sprint retrospective ----» Todos.
+*Compartir demos del sitio  ----» Todos.
 
 PRÓXIMA REUNIÓN
 05 de Octubre
