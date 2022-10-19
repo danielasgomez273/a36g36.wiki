@@ -212,3 +212,154 @@ PENDIENTES
 
 PRÓXIMA REUNIÓN
 06 de Octubre
+
+
+# Sprint Retrospective- Sprint 0 
+## 06 de Octubre de 2022
+
+### Sprint Retrospective| Daniela, Martín, David, Ihoana, Maximiliano, Daniel
+Tiempo dedicado: 20 min
+
+Link 
+
+# Sprint Planning - Sprint 1 
+## 06 de Octubre de 2022
+
+### Sprint Planning | Daniela, Martín, David, Ihoana, Maximiliano, Daniel
+Tiempo dedicado: 1 hora
+
+MINUTA
+
+* Trabajo en equipo: 
+- decidimos dividir y asignar tareas solo entre los integrantes activos del grupo. 
+- por disponibilidad de tiempo/acceso a PC/conectividad decidimos continuar trabajando en replit y subir los avances al repositorio grupal en GitHub.
+- disponer de tiempos para realizar reuniones de trabajo sincronico para resolver dudas. 
+- al trabajar en los repositorios comentar el código, para que sea más fácil editar. 
+- nos dividiremos en 2 equipos: 1) equipo paciente y 2) equipo prestador de salud; para trabajar de forma diferenciada las pantallas del user y admin respectivamente. 
+- Daniela dará soporte en temas médicos a ambos equipos. 
+* Frontend: definimos los wireframes del sitio para empezar a trabajar. 
+* Backend: repasamos puntos débiles y temas para repasar.
+
+PENDIENTES
+
+Repasar y ampliar información sobre los temas de backend----» Todos
+
+
+PRÓXIMA REUNIÓN
+
+07 de Octubre
+
+## 07 de Octubre de 2022
+
+### Daily #11 | Daniela, Martín, David, Ihoana
+Tiempo dedicado: 15 min
+
+MINUTA
+
+* Frontend: resolvimos algunas dudas, sobre la estructura de la pagina (VER sitemap y userflow en documentación)
+* Backend: resolvimos algunas dudas, sobre el modelo E-R (VER modelo de negocios) y planteamos la necesidad de una reunión más prolongada para trabajar de forma sincrónica.
+* Trabajo en equipo: decidimos trabajar en Replit para pulir la estructura y que el equipo de Front-end continue el trabajo en el repositorio grupal.
+
+PENDIENTES
+
+* Definir las estadísticas que mostrará el dashboard paciente/ user----» Equipo/Paciente (+ Daniela para consultas médicas)
+* Definir las estadísticas que mostrará el dashboard administrador de salud/ admin----» Equipo Administrador de Salud (+ Daniela para consultas médicas)
+* Manual de arquitectura de contenido ----» Todos colaborar !
+
+PRÓXIMA REUNIÓN
+
+10 de Octubre
+
+## 10 de Octubre de 2022
+
+### Daily #12  | Daniela, Martín, David, Ihoana, Maximiliano, Daniel
+Tiempo dedicado: 15min
+
+MINUTA
+
+* Frontend: reasignamos tareas, mañana daily para mostrar solo pantallas.
+* Backend: revisamos modelo E-R y agregamos tablas.
+* Trabajo en equipo: decidimos trabajar en Replit para pulir la estructura y que el equipo de Front-end continue el trabajo en el repositorio grupal.
+
+PENDIENTES
+
+* Dashboard user----» David, Ihoana
+* Dashboard admin----» Martín, Daniel
+* Restyling sitio ----» Daniela, Maximiliano
+
+PRÓXIMA REUNIÓN
+
+11 de Octubre
+
+## 11 de Octubre de 2022
+
+### Daily #13  | Daniela, Martín, David, Ihoana, Maximiliano, Daniel
+Tiempo dedicado: 15min
+
+MINUTA
+
+* Frontend: faltan definir pantallas “Nuevo registro de glucosa” y “Nuevo servicio”
+* Backend: revisamos modelo E-Ry relacional, surgieron muchas dudas, por lo que acordamos resolverlas en una reunión por separado.
+
+PENDIENTES
+
+* Pantallas pendientes ----» Equipo admin / Equipo user
+* BBDD  ----» Maximiliano, Martín, Daniela (y todo el que pueda sumarse !!)
+
+PRÓXIMA REUNIÓN
+
+13 de Octubre
+
+## 13 de Octubre de 2022
+
+### Espacio trabajo sincrónico | Martín, Maximiliano, Daniela, Romina
+Tiempo dedicado: 1 hora
+
+MINUTA
+
+* Backend: Revisamos el modelo de negocios, el modelo E-R /relacional y despejamos dudas.
+
+PENDIENTES
+
+* Subir el material generado a DRIVE----» Maximiliano
+
+PRÓXIMA REUNIÓN
+
+13 de Octubre
+
+## 15 de Octubre de 2022
+
+### Daily #14  | Daniela, Martín, David, Ihoana, Maximiliano, Daniel
+Tiempo dedicado: 15min
+
+MINUTA
+
+* Frontend: revisamos y corregimos el código, levantamos errores y mejoras para trabajar en los próximos días. 
+* Backend: decidimos avanzar con el script de BBDD, a trabajar en espacio sincrónico durante la semana.
+
+PENDIENTES
+
+* Subir producción a repositorio de GitHub----» Todos
+* Completar manual de arquitectura de contenido ----» Daniel (+Romina y Iohana de backup)
+
+PRÓXIMA REUNIÓN
+
+17 de Octubre
+
+## 15 de Octubre de 2022
+
+### Daily #14  | Daniela, Martín, David, Ihoana, Maximiliano, Daniel
+Tiempo dedicado: 15min
+
+MINUTA
+
+* Git/GitHub: resolvimos problemas/consultas para trabajar con Git/GitHub, VSC, consola. Hicimos demostraciones en vivo. 
+
+PENDIENTES
+
+* Terminar de subir producción a repositorio de GitHub----» Todos
+
+PRÓXIMA REUNIÓN
+
+17 de Octubre
+
