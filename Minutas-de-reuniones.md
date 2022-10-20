@@ -218,9 +218,9 @@ PRÓXIMA REUNIÓN
 ## 06 de Octubre de 2022
 
 ### Sprint Retrospective| Daniela, Martín, David, Ihoana, Maximiliano, Daniel
-Tiempo dedicado: 20 min
+Tiempo dedicado: 1 hora
 
-Link 
+[Ingresar ACÁ](https://www.figma.com/file/oAe0ZDlKDgZ6Xi7l8rBSJl/Sprint-Retrospective?node-id=0%3A1) 
 
 # Sprint Planning - Sprint 1 
 ## 06 de Octubre de 2022
