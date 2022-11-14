@@ -410,5 +410,19 @@ Terminar de subir producción a repositorio de GitHub----» Todos
 PRÓXIMA REUNIÓN
 05 de Noviembre
 
+05 de Noviembre de 2022
+Daily #  | Maximiliano, Martín, David, Daniel
+Tiempo dedicado: 30min
+MINUTA
 
+Puesta en común de devolución de Base de Datos
+Creación de páginas web para sitio web de Sistemas de Gestión de Contenidos
+
+PENDIENTES
+
+Terminar de escribir casos de uso
+Iniciar realización de video institucional
+Revisar funcionalidad de Front en Sitio Web
+Revisar funcionalidad del mensaje cuando el Registro da error
+Revisar validación del formulario
 
