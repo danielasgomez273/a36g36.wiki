@@ -363,8 +363,8 @@ PRÓXIMA REUNIÓN
 
 17 de Octubre
 
-## Sprint Planning - Sprint 2 - 17 de Octubre de 2022
-
+# Sprint Planning - Sprint 2 - 
+## 17 de Octubre de 2022
 
 ### Sprint Planning | Daniela, Martín, David, Ihoana, Maximiliano, Daniel
 Tiempo dedicado: 15min
@@ -390,4 +390,25 @@ Terminar de subir producción a repositorio de GitHub----» Todos
 
 PRÓXIMA REUNIÓN
 20 de Octubre
+
+## 20 de Octubre de 2022
+
+### Daily #15  | Daniela, Martín, Ihoana
+Tiempo dedicado: 15min
+
+MINUTA
+Issues: Daniela agregará las issues del Sprint 2 y todos deben asignarse /reasignarse tareas. 
+Devolucion del Sprint 1: no esperemos la devolución, seguir trabajando el los pendientes y cerrar issues a medida que vayamos terminando. 
+Hosting sitio institucional: ni bien esté habilitado empezamos a trabajar. 
+Frontend: queda pendiente subir la carpeta de imágenes, completar las paginas según el sitemap, mejorar la navegabilidad y el restyling de todo el sitio. 
+Backend: atentos a los foros!! que los profes subirán unos pequeños tutoriales para comprender los stacks que nos faltan conocer para completar las funcionalidades del sitio.
+Ceremonia con el docente/Valoración de Proyecto Integrador: no tenemos respuesta aún del profe, atentos al foro!!
+
+PENDIENTES
+Terminar de subir producción a repositorio de GitHub----» Todos
+
+PRÓXIMA REUNIÓN
+05 de Noviembre
+
+
 
