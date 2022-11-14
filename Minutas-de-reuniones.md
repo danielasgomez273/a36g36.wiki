@@ -375,7 +375,19 @@ PENDIENTES
 Terminar de subir producción a repositorio de GitHub----» Todos
 
 PRÓXIMA REUNIÓN
-17 de Octubre
+18 de Octubre
 
+Sprint Retrospective - Sprint 1   
+18 de Octubre de 2022
 
+Sprint Planning | Daniela, Martín, David, Ihoana, Maximiliano, Daniel
+Tiempo dedicado: 15min
+MINUTA
+Git/GitHub: resolvimos problemas/consultas para trabajar con Git/GitHub, VSC, consola. Hicimos demostraciones en vivo. 
+
+PENDIENTES
+Terminar de subir producción a repositorio de GitHub----» Todos
+
+PRÓXIMA REUNIÓN
+20 de Octubre
 
