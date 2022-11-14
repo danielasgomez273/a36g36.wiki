@@ -363,3 +363,19 @@ PRÓXIMA REUNIÓN
 
 17 de Octubre
 
+## Sprint Planning - Sprint 2 - 17 de Octubre de 2022
+
+
+### Sprint Planning | Daniela, Martín, David, Ihoana, Maximiliano, Daniel
+Tiempo dedicado: 15min
+MINUTA
+Git/GitHub: resolvimos problemas/consultas para trabajar con Git/GitHub, VSC, consola. Hicimos demostraciones en vivo. 
+
+PENDIENTES
+Terminar de subir producción a repositorio de GitHub----» Todos
+
+PRÓXIMA REUNIÓN
+17 de Octubre
+
+
+
