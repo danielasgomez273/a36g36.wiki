@@ -410,8 +410,8 @@ Terminar de subir producción a repositorio de GitHub----» Todos
 PRÓXIMA REUNIÓN
 05 de Noviembre
 
-05 de Noviembre de 2022
-Daily #  | Maximiliano, Martín, David, Daniel
+## 05 de Noviembre de 2022
+###  Daily #  | Maximiliano, Martín, David, Daniel
 Tiempo dedicado: 30min
 MINUTA
 
