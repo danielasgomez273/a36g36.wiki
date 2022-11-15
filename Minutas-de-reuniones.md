@@ -344,11 +344,11 @@ PENDIENTES
 
 PRÓXIMA REUNIÓN
 
-17 de Octubre
+16 de Octubre
 
-## 15 de Octubre de 2022
+## 16 de Octubre de 2022
 
-### Daily #14  | Daniela, Martín, David, Ihoana, Maximiliano, Daniel
+### Daily #15  | Daniela, Martín, David, Ihoana, Maximiliano, Daniel
 Tiempo dedicado: 15min
 
 MINUTA
@@ -363,40 +363,51 @@ PRÓXIMA REUNIÓN
 
 17 de Octubre
 
-# Sprint Planning - Sprint 2 - 
+
+# Sprint Planning - Sprint 2  
 ## 17 de Octubre de 2022
 
-### Sprint Planning | Daniela, Martín, David, Ihoana, Maximiliano, Daniel
-Tiempo dedicado: 15min
-MINUTA
-Git/GitHub: resolvimos problemas/consultas para trabajar con Git/GitHub, VSC, consola. Hicimos demostraciones en vivo. 
+### Sprint Planning | Daniela, Martín, David, Maximiliano, Daniel
+Tiempo dedicado: 1 hora
 
-PENDIENTES
-Terminar de subir producción a repositorio de GitHub----» Todos
+MINUTA
+
+Trabajo en equipo:
+
+dividir y asignar tareas solo entre los integrantes activos: Maximiliano, Daniel, David, Martin y Daniela.
+continuar trabajando en replit por disponibilidad de tiempo/acceso a PC/conectividad y subir los avances al repositorio grupal en GitHub.
+dispone de tiempo durante la semana para generar espacios de trabajo sincrónico.
+Modulo Programador Full-Stack: continuar con plan de trabajo según lo acordado.
+
+Frontend: definimos los wireframes del sitio para empezar a trabajar.
+Backend: repasamos puntos débiles y temas para repasar.
+
 
 PRÓXIMA REUNIÓN
+
 18 de Octubre
 
 Sprint Retrospective - Sprint 1   
 18 de Octubre de 2022
 
-Sprint Planning | Daniela, Martín, David, Ihoana, Maximiliano, Daniel
-Tiempo dedicado: 15min
-MINUTA
-Git/GitHub: resolvimos problemas/consultas para trabajar con Git/GitHub, VSC, consola. Hicimos demostraciones en vivo. 
+Sprint Planning | Daniela, Martín, David, Maximiliano, Daniel
+Tiempo dedicado: 30 min
 
-PENDIENTES
-Terminar de subir producción a repositorio de GitHub----» Todos
+MINUTA
+
+Trabajamos con Mentimeter y Figma. 
 
 PRÓXIMA REUNIÓN
-20 de Octubre
 
-## 20 de Octubre de 2022
+19 de Octubre
 
-### Daily #15  | Daniela, Martín, Ihoana
+## 19 de Octubre de 2022
+
+### Daily #16  | Daniela, Martín, 
 Tiempo dedicado: 15min
 
 MINUTA
+
 Issues: Daniela agregará las issues del Sprint 2 y todos deben asignarse /reasignarse tareas. 
 Devolucion del Sprint 1: no esperemos la devolución, seguir trabajando el los pendientes y cerrar issues a medida que vayamos terminando. 
 Hosting sitio institucional: ni bien esté habilitado empezamos a trabajar. 
@@ -405,9 +416,33 @@ Backend: atentos a los foros!! que los profes subirán unos pequeños tutoriales
 Ceremonia con el docente/Valoración de Proyecto Integrador: no tenemos respuesta aún del profe, atentos al foro!!
 
 PENDIENTES
+
 Terminar de subir producción a repositorio de GitHub----» Todos
 
 PRÓXIMA REUNIÓN
+
+05 de Noviembre
+
+## 20 de Octubre de 2022
+
+### Daily #15  | Daniela, Martín, 
+Tiempo dedicado: 15min
+
+MINUTA
+
+Issues: Daniela agregará las issues del Sprint 2 y todos deben asignarse /reasignarse tareas. 
+Devolucion del Sprint 1: no esperemos la devolución, seguir trabajando el los pendientes y cerrar issues a medida que vayamos terminando. 
+Hosting sitio institucional: ni bien esté habilitado empezamos a trabajar. 
+Frontend: queda pendiente subir la carpeta de imágenes, completar las paginas según el sitemap, mejorar la navegabilidad y el restyling de todo el sitio. 
+Backend: atentos a los foros!! que los profes subirán unos pequeños tutoriales para comprender los stacks que nos faltan conocer para completar las funcionalidades del sitio.
+Ceremonia con el docente/Valoración de Proyecto Integrador: no tenemos respuesta aún del profe, atentos al foro!!
+
+PENDIENTES
+
+Terminar de subir producción a repositorio de GitHub----» Todos
+
+PRÓXIMA REUNIÓN
+
 05 de Noviembre
 
 ## 05 de Noviembre de 2022
