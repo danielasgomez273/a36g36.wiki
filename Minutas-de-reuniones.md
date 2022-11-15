@@ -421,33 +421,43 @@ Terminar de subir producción a repositorio de GitHub----» Todos
 
 PRÓXIMA REUNIÓN
 
-05 de Noviembre
+20 de Octubre
 
-## 20 de Octubre de 2022
+## 21 de Octubre de 2022
 
-### Daily #15  | Daniela, Martín, 
+### Daily #17  | Daniela, Martín, Daniel, Maxi, David
 Tiempo dedicado: 15min
 
 MINUTA
 
-Issues: Daniela agregará las issues del Sprint 2 y todos deben asignarse /reasignarse tareas. 
-Devolucion del Sprint 1: no esperemos la devolución, seguir trabajando el los pendientes y cerrar issues a medida que vayamos terminando. 
-Hosting sitio institucional: ni bien esté habilitado empezamos a trabajar. 
-Frontend: queda pendiente subir la carpeta de imágenes, completar las paginas según el sitemap, mejorar la navegabilidad y el restyling de todo el sitio. 
-Backend: atentos a los foros!! que los profes subirán unos pequeños tutoriales para comprender los stacks que nos faltan conocer para completar las funcionalidades del sitio.
-Ceremonia con el docente/Valoración de Proyecto Integrador: no tenemos respuesta aún del profe, atentos al foro!!
+Completar Manual de Contenido: Daniel redactará los textos del sitio. 
+Nombre de nuestra empresa ficticia: hablamos sobre posibles nombres y habilitamos uns encuesta para decidir.
+Hosting sitio institucional: Cliente habilitado, falta habilitación WP.
 
 PENDIENTES
 
-Terminar de subir producción a repositorio de GitHub----» Todos
+Manual de Contenido----» Daniel (Maximiliano y Daniela de backup)
 
-PRÓXIMA REUNIÓN
 
-05 de Noviembre
+## 22 de Octubre de 2022
 
-## 05 de Noviembre de 2022
-###  Daily #  | Maximiliano, Martín, David, Daniel
-Tiempo dedicado: 30min
+Espacio trabajo sincrónico | Martín, Maximiliano, Daniela, David
+Tiempo dedicado: 1:30 hora
+
+MINUTA
+
+Backend: Revisamos el modelo E-R /relacional, el script y despejamos dudas.
+
+PENDIENTES
+
+Subir el material generado a DRIVE----» David
+
+
+## 22 de Octubre de 2022
+
+###  Daily #18  | Maximiliano, Martín, David, Daniel, Daniela
+Tiempo dedicado: 15 min
+
 MINUTA
 
 Puesta en común de devolución de Base de Datos
@@ -460,4 +470,296 @@ Iniciar realización de video institucional
 Revisar funcionalidad de Front en Sitio Web
 Revisar funcionalidad del mensaje cuando el Registro da error
 Revisar validación del formulario
+
+PRÓXIMA REUNIÓN
+
+23 de Octubre
+
+## 22 de Octubre de 2022
+
+###  Daily #19  | Maximiliano, Martín, David, Daniel, Daniela
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Dashboard user /admin: revisamos lo trabajado y despejamos dudas.
+
+PENDIENTES
+
+Subir modificaciones al repo ----» Cada equipo (paciente / prestador respectivamente)
+
+PRÓXIMA REUNIÓN
+
+24 de Octubre
+
+
+## 24 de Octubre
+
+###  Daily #20  | Maximiliano, Martín, David, Daniel, Daniela
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Devolución del Sprint: analizamos la devolución y dividimos los puntos a mejorar entre todos.
+
+PENDIENTES
+
+Subir modificaciones al repo ----» TODOS ! ACTUALIZAR REPO !
+
+PRÓXIMA REUNIÓN
+
+26 de Octubre
+
+
+## 26 de Octubre
+
+###  Daily #21  | Maximiliano, Martín, David, Daniel, Daniela
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Navegavilidad del sitio: analizamos como mejorar la navegabilidad del sitio, revisamos links y botones.
+
+PENDIENTES
+
+Buscar como hacer un back-to- top button ----» TODOS 
+
+PRÓXIMA REUNIÓN
+
+27 de Octubre
+
+## 27 de Octubre de 2022
+
+Espacio trabajo sincrónico | Martín, Maximiliano, Daniela, David
+Tiempo dedicado: 1:30 hora
+
+MINUTA
+
+WordPress: Trabajamos en local con diferentes temas y editores. Despejamos dudas
+
+PENDIENTES
+
+Practicar y trabajar en sus CV personales ----» TODOS 
+
+PRÓXIMA REUNIÓN
+
+29 de Octubre
+
+## 29 de Octubre
+
+###  Daily #22  | Maximiliano, Martín, David, Daniel, Daniela
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Mostramos avances de cada equipo: revisamos front / back / wordpress y planteamos dudas. 
+
+PENDIENTES
+
+Revisar clases ----» TODOS
+
+PRÓXIMA REUNIÓN
+
+30 de Octubre
+
+## 30 de Octubre
+
+###  Daily #23  | Maximiliano, Martín, David, Daniel, Daniela
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Trabajo en equipo: Dejamos de trabajar en replit!!!
+Backend: Debido a que continuamos con muchas dudas, decidimos cambiar la próxima daily por un encuentro de trabajo sincrónico.  
+
+PRÓXIMA REUNIÓN
+
+01 de Noviembre
+
+## 01 de Noviembre de 2022
+
+Espacio trabajo sincrónico | Martín, Maximiliano, Daniela, David, Daniel
+Tiempo dedicado: 1:30 hora
+
+MINUTA
+
+Sincrónico Backend: Trabajamos sobre el CRUD, revisamos documentación y despejamos dudas.
+
+PENDIENTES
+
+Subir CRUD y lo trabajado en el encuentro ----» David y Martín
+
+PRÓXIMA REUNIÓN
+
+02 de Noviembre 
+
+## 02 de Noviembre de 2022
+
+Espacio trabajo sincrónico | Martín, Maximiliano, Daniela, David, Daniel
+Tiempo dedicado: 1:30 hora
+
+MINUTA
+
+Sincrónico Frontend: Trabajamos sobre el mapa de sitio, listamos los errores y los dividimos para trabajar en los próximos días. 
+Wordpress: Avanzamos sobre las paginas, segun los wireframes que compartimos. Creamos los templantes de cada página. 
+
+PENDIENTES
+
+Subir avances y lo trabajado en el encuentro ----» Daniela, Maximiliano
+Trabajar sobre CV en WP de Pissis ----» TODOS
+
+PRÓXIMA REUNIÓN
+
+04 de Noviembre 
+
+## 04 de Noviembre de 2022
+
+Espacio trabajo sincrónico | Martín, Maximiliano, Daniela, David, Daniel
+Tiempo dedicado: 1:30 hora
+
+MINUTA
+
+Sincrónico Backend: Trabajamos sobre el scrip de la BBDD, revisamos el modelo relacional.
+
+PENDIENTES
+
+Subir avances y lo trabajado en el encuentro ----» David y Martín
+
+PRÓXIMA REUNIÓN
+
+05 de Noviembre 
+
+## 05 de Noviembre 
+
+Espacio trabajo sincrónico | Martín, Maximiliano, Daniela, David, Daniel
+Tiempo dedicado: 1:30 hora
+
+MINUTA
+
+WP Pissis: Revisamos pagina de TECNOLOGIAS, CV y discutimos opciones de BLOG. 
+
+PRÓXIMA REUNIÓN
+
+06 de Noviembre
+
+## 06 de Noviembre
+
+###  Daily #24  | Maximiliano, Martín, David, Daniel, Daniela
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Trabajo en equipo: Actualizar en GitHub lo que trabajamos en local. Hacer pull antes de comenzar a trabajar ! 
+Backend: Debido a que continuamos con muchas dudas, decidimos cambiar la próxima daily por un encuentro de trabajo sincrónico.  
+
+PRÓXIMA REUNIÓN
+
+07 de Noviembre
+
+## 07 de Noviembre de 2022
+
+Espacio trabajo sincrónico | Martín, Maximiliano, Daniela, David, Daniel
+Tiempo dedicado: 1:30 hora
+
+MINUTA
+
+Sincrónico Backend: Trabajamos sobre el scrip de la BBDD y consultas Insert - Select - Update - JOIN. También revisamos el diagrama de casos de uso. Revisamos los avances del trabajo, resolvimos dudas.
+
+PENDIENTES
+
+Subir avances y lo trabajado en el encuentro ----» David, Maximiliano y Martín
+
+PRÓXIMA REUNIÓN
+
+08 de Noviembre 
+
+## 08 de Noviembre  de 2022
+
+Espacio trabajo sincrónico | Martín, Maximiliano, Daniela, David, Daniel
+Tiempo dedicado: 1:30 hora
+
+MINUTA
+
+Sincrónico Documentación: Revisamos IEE830, Kanban, bitácora de minutas y documento de casos de uso. 
+
+PENDIENTES
+
+Buscar modelo de documentación de casos de uso ----» TODOS
+Revisar redacción de documentación de casos de uso ----» Daniel, Daniela.
+
+PRÓXIMA REUNIÓN
+
+08 de Noviembre 
+
+## 08 de Noviembre
+
+###  Daily #25  | Maximiliano, Martín, David, Daniel, Daniela
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Trabajo en equipo: Actualizar en GitHub lo que trabajamos en local. NO OLVIDAR !!
+Video: Comenzamos a trabajar en el scrip del video de presentación. 
+
+PENDIENTES
+
+Subir archivo de propuesta de script ----» Daniel
+
+PRÓXIMA REUNIÓN
+
+10 de Noviembre
+
+## 10 de Noviembre
+
+###  Daily #26  | Maximiliano, Martín, David, Daniel, Daniela
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Trabajo en equipo: Actualizar el repo los pequeños detalles que vayamos encontrando. 
+Video: Primera prueba de grabación.  
+
+
+PRÓXIMA REUNIÓN
+
+12 de Noviembre
+
+## 12 de Noviembre
+
+###  Daily #26  | Maximiliano, Martín, David, Daniel, Daniela
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Video: Segunda prueba de grabación. Decidimos grabar una sesión de meet. 
+
+PENDIENTES
+
+Edición y subir video a compartida ----» Daniela
+
+PRÓXIMA REUNIÓN
+
+14 de Noviembre
+
+
+## 14 de Noviembre
+
+###  Daily #26  | Maximiliano, Martín, David, Daniel, Daniela
+Tiempo dedicado: 15 min
+
+MINUTA
+
+Revisamos todo el sitio y los pendientes.
+
+PENDIENTES
+
+Sitio online ----» Daniela
+Subir docuemntación ----» Daniel
+Revisar Backend ----» David, Martín + Daniela 
+Revisar Frontend ----» Maximiliano, Daniel + Daniela
+Subir video a youtube ----» Daniela
+
+
+
+
 
