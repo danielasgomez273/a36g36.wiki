@@ -1,4 +1,4 @@
-El grupo "One Drop App" para el ciclo lectivo 2023 se comprende de:
+El grupo "One Drop App" para el ciclo lectivo 2023 está integrado por:
 
 * Daniela Gómez
 * David Costa
