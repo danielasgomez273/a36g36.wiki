@@ -7,5 +7,5 @@ El grupo "One Drop App" para el ciclo lectivo 2023 está integrado por:
 * Jimena Paredes
 * Daniel Herrera
 
-Scrum Master inicial:
+Scrum Master Sprint 1:
 * Maximiliano Covaro
