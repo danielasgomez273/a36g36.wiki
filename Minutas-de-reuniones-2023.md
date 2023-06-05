@@ -408,7 +408,7 @@ Tiempo dedicado: 2 horas
 
 MINUTA
 
-ENTREGA DE SPRINT 2
+ENTREGA DE SPRINT 3
 * Editamos el video y lo subimos al canal de Youtube
 * Revisamos TODO el repositorio antes de la entrega y realizamos el merge a main entre todos en vivo.
 
