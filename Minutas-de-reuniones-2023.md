@@ -249,3 +249,171 @@ PROXIMA REUNIÓN
 
 10 de Mayo de 2023
 
+# Sprint Planning   - Sprint 2 2023
+## 10 de Mayo de 2023
+
+### Sprint Planning 2 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+Tiempo dedicado: 2 horas
+
+MINUTA
+
+* Trabajo en equipo: redefinimos tiempos y espacios de trabajo. Repartimos tareas y acordamos prioridades. 
+* Metodologias Agiles: decidimos darle mas importancia a los “ESPACIO DE TRABAJO SINCRONICO” y reducir la cantidad de dailys durante la semana, para no saturarnos. PERO todos los dias debemos estar al pendiente del grupo de Whatsapp donde debemos reportar demoras y avances. Si NO podemos resolverlo por ese medio, nos conectamos. 
+* Recursos compartidos: compartimos en la carpeta de DRIVE recursos nuevos para este Sprint
+*Scrum master: Jime Paredes asumira este rol durante este Sprint. 
+
+PENDIENTES
+
+* PRACTICAR !! Tomar como prioridad las consignas del Sprint ----» TODOS
+* Reportar avances/bloqueos TODOS los dias a partir de las 22:00 ----» TODOS
+
+PROXIMA REUNIÓN
+
+15  de Mayo
+
+## 15 de Mayo 2023
+
+### Espacio trabajo sincrónico #5 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+Tiempo dedicado: 2 horas
+
+MINUTA
+
+* ENTREGA/Evidencia 4: revisamos consignas y dudas surgidas sobre la entrega.
+* Foro: Consulta en el foro de One Drop sobre la posibilidad de mantener las bases de datos desarrolladas durante 2022 en Flash, Python y SQLite en lugar de migrarlas a Django como plantea la consigna.
+* One Drop APP: trabajamos entre todos compartiendo pantalla, revisamos dudas surgidas en ambos equipos - Front y Back.
+
+PROXIMA REUNIÓN
+
+17 de Mayo
+
+## 17 de Mayo 2023
+
+### Espacio trabajo sincrónico #6 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+Tiempo dedicado: 2 horas
+
+MINUTA
+
+* Investigamos sobre cómo consumir API RESTful con Angular 
+* One Drop APP: trabajamos entre todos en la creación de uno de los servicios.
+
+PROXIMA REUNIÓN
+
+19 de Mayo
+
+## 19 de Mayo 2023
+
+### Espacio trabajo sincrónico #7 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+Tiempo dedicado: 2 horas
+
+MINUTA
+
+* Realizamos de Login en Angular: componentes, routings, forms, services y observables.
+* Habilitamos páginas de admin Dashboard y usuario Dashboard 
+* Modificamos el CSS en algunas páginas
+* Revisamos y comenzamos a trabajar para dejar las paginas responsivas.
+
+PROXIMA REUNIÓN
+
+21 de Mayo
+
+## 21 de Mayo 2023
+
+### Espacio trabajo sincrónico #8 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+Tiempo dedicado: 2 horas
+
+MINUTA
+
+ENTREGA DE SPRINT 2
+* Revisamos TODO el repositorio antes de la entrega y realizamos el merge a main entre todos en vivo.
+
+PROXIMA REUNIÓN
+
+24 de Mayo
+
+# Sprint Planning   - Sprint 3 2023
+## 24 de Mayo de 2023
+
+### Sprint Planning 3 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+Tiempo dedicado: 2 horas
+
+MINUTA
+
+* Metodologias Agiles: continuamos trabajando en “ESPACIO DE TRABAJO SINCRONICO” para que todos podamos ver y resolver dudas y errores en vivo. Esto nos permite que quienes no pueden acceder a PC al momento de la reunion, tambien puedan hacer aportes en vivo. 
+* Recursos compartidos: compartimos en la carpeta de DRIVE recursos nuevos para este Sprint. Tambien revisamos el Backlog y decidimos redefinir el Kanban para que nos resulte mas facil registrar el avance en el trabajo.
+*Scrum master: Martin Delhugo asumira este rol durante este Sprint. 
+
+PENDIENTES
+
+* PRACTICAR !! Tomar como prioridad las consignas del Sprint ----» TODOS
+* Reportar avances/bloqueos TODOS los dias a partir de las 22:00 ----» TODOS
+
+PROXIMA REUNIÓN
+
+25  de Mayo
+
+## 25 de Mayo 2023
+
+### Espacio trabajo sincrónico #9 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+Tiempo dedicado: 2 horas
+
+MINUTA
+
+* Lectura de  requerimientos del Sprint 3 y socialización de dudas luego de la clase
+* Actualización de tareas en Github, creación de columnas con carga pendientes a revisar.
+* Se modifica JSON del proyecto 
+* Migración del back-end a Django
+* Revisión de formularios reactivos e investigar cómo conectar Front-End con Back-End
+* Investigar cómo se realizan los Post
+
+
+PROXIMA REUNIÓN
+
+27 de Mayo
+
+## 27 de Mayo 2023
+
+### Espacio trabajo sincrónico #10 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+Tiempo dedicado: 2 horas
+
+MINUTA
+
+* Trabajamos sobre el Backend: revisamos cambios, socializamos dudas y repasamos el material de estudio y tutoriales de la carpeta de DRIVE y aula virtual. 
+
+
+PROXIMA REUNIÓN
+
+01 Junio 
+
+## 01 Junio 2023
+
+### Espacio trabajo sincrónico #11 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+Tiempo dedicado: 2 horas
+
+MINUTA
+
+* Creación de servicio para formulario de contacto
+* Conexión de servicio para hacer realización de servicio
+* Modificación de estilos en servicios.component de formularios de registro, de estilos de contacto y actualización registro component.
+
+
+PROXIMA REUNIÓN
+
+04 Junio 
+
+
+## 04 Junio 2023
+
+### Espacio trabajo sincrónico #12 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+Tiempo dedicado: 2 horas
+
+MINUTA
+
+ENTREGA DE SPRINT 2
+* Editamos el video y lo subimos al canal de Youtube
+* Revisamos TODO el repositorio antes de la entrega y realizamos el merge a main entre todos en vivo.
+
+PROXIMA REUNIÓN
+
+07 Junio 
+
+
