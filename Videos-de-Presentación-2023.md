@@ -1,4 +1,4 @@
-## Los invitamos a ingresar a los siguientes enlaces para los videos de presentacion de incrementos durante éste año 2023: 
+Los invitamos a ingresar a los siguientes enlaces para los videos de presentacion de incrementos durante éste año 2023: 
 
 ### Video - Sprint 3 
 
