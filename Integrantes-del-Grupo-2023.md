@@ -1,4 +1,4 @@
-El grupo "One Drop App" para el ciclo lectivo 2023 está integrado por:
+El grupo "One Drop App" se integró en el primer semestre del ciclo lectivo 2023 para el Módulo E-commerce por:
 
 * Daniela Gómez
 * David Costa
@@ -7,5 +7,7 @@ El grupo "One Drop App" para el ciclo lectivo 2023 está integrado por:
 * Jimena Paredes
 * Daniel Herrera
 
-Scrum Master Sprint 1:
-* Maximiliano Covaro
+En el segundo semestre, para el Módulo App Mobile, se suman al grupo:
+
+* Pablo Esteban Medina
+* Eduardo José Iuorio
