@@ -1,4 +1,3 @@
-# OneDrop
 ## El grupo "One Drop App" para el segundo semestre del ciclo lectivo 2023 está integrado por:
 
 * Daniela Gómez
@@ -16,8 +15,12 @@ El desarrollo de este semestre será orientado a la creación de la Aplicación 
 Dados los espacios curriculares que cursaremos tendremos en cuenta fundamentos como testing y ciberseguridad en el desarrollo de la aplicación mobile.
 
 
-## Links Varios(¿?):
+## Links a demás documentación:
 
-Diseño en Figma: 
+Documento IEEE 830:[link](https://docs.google.com/document/d/1ERXhbp5O8fGvrhDi7wnTuZth5PMjCL6I/edit)
+
+Diseño en Figma:[link](https://www.figma.com/file/dB58vhbAfMUcd69yFqaLMC/OneDrop-MOBILE?type=design&node-id=0-1&mode=design&t=RkwhrMjxx8XsrDem-0)
+
+
 
 
