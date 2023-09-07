@@ -34,3 +34,5 @@ En este segundo semestre, nos embarcamos en la aventura de crear una App Mobile,
 * Daniel Herrera
 * Pablo Esteban Medina
 * Eduardo José Iuorio
+[EDUARDO IUORIO CARTA DE PRESENTACION ONEDROP.pdf](https://github.com/danielasgomez273/a36g36/files/12544128/EDUARDO.IUORIO.CARTA.DE.PRESENTACION.ONEDROP.pdf)
+[ONEDROP PRESENTATION LETTER - EDUARDO IUORIO.pdf](https://github.com/danielasgomez273/a36g36/files/12544139/ONEDROP.PRESENTATION.LETTER.-.EDUARDO.IUORIO.pdf)
