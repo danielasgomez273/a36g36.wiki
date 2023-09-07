@@ -62,10 +62,10 @@ PENDIENTES
 * Crear nueva pagina en Wiki para este semestre ----» Daniel - LISTO!
 * Actualizar carpeta de DRIVE y compartir link ----» Daniela - LISTO! 
 * Anotar dudas/consultas tecnicas sobre Android Studio ----» Todos - EN PROCESO (NO dormirse!)
-* PRIORIDAD Nº 1 Revisar el backlog y adaptarlo al proyecto de APP movile ----» Todos - EN PROCESO - Quedan en el IEE830 las funciones basicas de la APP que acordamos, para que empecemos a trabajar las US y TK. 
+* PRIORIDAD Nº 1 Revisar el backlog y adaptarlo al proyecto de APP mobile ----» Todos - EN PROCESO - Quedan en el IEE830 las funciones basicas de la APP que acordamos, para que empecemos a trabajar las US y TK. 
 * Actualizar README ----» Todos - EN PROCESO - Cerrar pull request y actualizar los nombres de todos los integrantes. 
 
-PROXIMA REUNIÓN
+PRÓXIMA REUNIÓN
 * 05 de Septiembre de 2023
 
 ## 05 de Septiembre de 2023
@@ -73,14 +73,14 @@ PROXIMA REUNIÓN
 Tiempo dedicado: 4 horas
 
 MINUTA
-* ENTREGA/Evidencia 2 (Sprint 0): Trabajamos en 2  turnos separados y repasamos las consignas de la entrega y las proximas. Algunos integrantes pudieron conectarse a la sesion de Meet, otros participaron online a través del chat de DRIVE y Whatsapp.
+* ENTREGA/Evidencia 2 (Sprint 0): Trabajamos en 2  turnos separados y repasamos las consignas de la entrega y las próximas. Algunos integrantes pudieron conectarse a la sesión de Meet, otros participaron online a través del chat de DRIVE y Whatsapp (Eduardo Iuorio).
 * Repasamos el documento IEEE830 y lo completamos. 
 * Revisamos el Sprint Backlog y corregimos errores de redacción.
-* Actualizamos el repositorio
+* Actualizamos el repositorio.
 * Creamos el espacio grupal en el foro de consultas sobre el proyecto.
 * Sprint Retrospective: usaremos Figma (link en Documentación de Wiki) para dejar el registro de la reunión (fecha a definir)
 
-PROXIMA REUNIÓN
+PRÓXIMA REUNIÓN
 * 06 de Septiembre
 
 
