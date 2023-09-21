@@ -100,21 +100,21 @@ Estuvimos esbozando los diseños en el link que pase arriba. Una vez que este li
 ## 18 de Septiembre 2023:
 ### Daily #04 | Maximiliano, Martín, Daniel, David, Daniela, Jimena, Pablo, Eduardo 
 Tiempo dedicado: 15 min
-*Socializamos la incorporación de nuevas funcionalidades para la app OneDrop en prototipo de Figma
+* Socializamos la incorporación de nuevas funcionalidades para la app OneDrop en prototipo de Figma
 
 Por hacer:
-*Considerar nuevas funcionalidades en el marco del trazado del flujo de usuarios (user flow)
-*Revisar modelo de negocio plasmado en IEEE 830 a partir de incorporación de nuevas funcionalidades en app One Drop
+* Considerar nuevas funcionalidades en el marco del trazado del flujo de usuarios (user flow)
+* Revisar modelo de negocio plasmado en IEEE 830 a partir de incorporación de nuevas funcionalidades en app One Drop
 
 ## 20 de Septiembre 2023:
 ### Daily #05 | Maximiliano, Martín, Daniel, David, Daniela, Jimena, Pablo, Eduardo 
 Tiempo dedicado: 15 min
-*Se socializaron avances de diagrama de user flow, modelo de negocios y creación de user personas
-*Se acordó la permanencia del registro manual de peso, glucosa, presión sanguínea y análisis clínicos de forma manual como está diseñado en Figma y se analizó la posibilidad de plantear como PROPUESTA la vinculación con otras apps (Accu Chek, Google Fit)
-*Se consensuó continuar con el Dashboard de Usuario diagramado en Figma, incorporar consejos y noticias, a su vez que la app tenga acceso a cámara para subir fotos de análisis clínicos.
-*Se estableció que "One Drop App" sea una suerte de billetera virtual donde el usuario persona tenga a disposición sus análisis clínicos manuales de forma digital para la consulta del médico
+* Se socializaron avances de diagrama de user flow, modelo de negocios y creación de user personas
+* Se acordó la permanencia del registro manual de peso, glucosa, presión sanguínea y análisis clínicos de forma manual como está diseñado en Figma y se analizó la posibilidad de plantear como PROPUESTA la vinculación con otras apps (Accu Chek, Google Fit)
+* Se consensuó continuar con el Dashboard de Usuario diagramado en Figma, incorporar consejos y noticias, a su vez que la app tenga acceso a cámara para subir fotos de análisis clínicos.
+* Se estableció que "One Drop App" sea una suerte de billetera virtual donde el usuario persona tenga a disposición sus análisis clínicos manuales de forma digital para la consulta del médico
 
 Por hacer:
-*Registrar en wiki de Github avances individuales o grupales
-*Back: Propuesta de David: Obtener autenticación a partir de plataforma de terceros (Ej: Firebase de Google) para registro de usuario, login. Una vez que la app está autenticada, al asumir que el teléfono celular es personal, se evitaría que nosotros hagamos la autenticación.
+* Registrar en wiki de Github avances individuales o grupales
+* Back: Propuesta de David: Obtener autenticación a partir de plataforma de terceros (Ej: Firebase de Google) para registro de usuario, login. Una vez que la app está autenticada, al asumir que el teléfono celular es personal, se evitaría que nosotros hagamos la autenticación.
 
