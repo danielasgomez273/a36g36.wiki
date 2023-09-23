@@ -118,3 +118,39 @@ Por hacer:
 * Registrar en wiki de Github avances individuales o grupales
 * Back: Propuesta de David: Obtener autenticación a partir de plataforma de terceros (Ej: Firebase de Google) para registro de usuario, login. Una vez que la app está autenticada, al asumir que el teléfono celular es personal, se evitaría que nosotros hagamos la autenticación.
 
+## 22 de Septiembre 2023:
+### Daily #06 | Maximiliano, Martín, Daniel, David, Daniela, Jimena, Pablo, Eduardo 
+Tiempo dedicado: 20 min
+Socialización de trabajos:
+
+Daniela y Daniel:
+*Diseño del mapa de sitio tanto de Usuario Registrado como de Usuario Nuevo, funcionalidades que tendrá One Drop App
+*Se compartió además el diseño de user flow en Figma.
+
+Back:
+David: 
+*Crud que será base para el resto de las pantallas
+*Se acordó que los registros y valores permanezcan en una única pantalla
+
+Maxi:
+*Se realizó registro y login por SQLite - no se va usar Firebase
+
+Por hacer:
+Testing:
+*Actividad solicitada para el Sprint 1 - Daniela y Daniel
+
+Por hacer:
+Diseño:
+*Definir pantalla splash y pantalla onboarding
+*Corregir Fecha - Hora - Valor en Diseño de Registro de Peso, Tensión Arterial
+*Incorporar altura en pantalla de Datos Médicos
+
+*Revisar Diagrama de entidad-relación elaborados por Jime y Martín
+
+Por hacer:
+Back: 
+*Sacar fotos, crear galería de imágenes y almacenar
+*Generar gráficos
+*Incorporar estilos 
+
+*Próxima reunión: Lunes 25/09/23 - 22 hs.
