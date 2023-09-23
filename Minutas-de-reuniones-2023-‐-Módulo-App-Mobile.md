@@ -124,33 +124,33 @@ Tiempo dedicado: 20 min
 Socialización de trabajos:
 
 Daniela y Daniel:
-*Diseño del mapa de sitio tanto de Usuario Registrado como de Usuario Nuevo, funcionalidades que tendrá One Drop App
-*Se compartió además el diseño de user flow en Figma.
+* Diseño del mapa de sitio tanto de Usuario Registrado como de Usuario Nuevo, funcionalidades que tendrá One Drop App
+* Se compartió además el diseño de user flow en Figma.
 
 Back:
 David: 
-*Crud que será base para el resto de las pantallas
-*Se acordó que los registros y valores permanezcan en una única pantalla
+* Crud que será base para el resto de las pantallas
+* Se acordó que los registros y valores permanezcan en una única pantalla
 
 Maxi:
-*Se realizó registro y login por SQLite - no se va usar Firebase
+* Se realizó registro y login por SQLite - no se va usar Firebase
 
 Por hacer:
 Testing:
-*Actividad solicitada para el Sprint 1 - Daniela y Daniel
+* Actividad solicitada para el Sprint 1 - Daniela y Daniel
 
 Por hacer:
 Diseño:
-*Definir pantalla splash y pantalla onboarding
-*Corregir Fecha - Hora - Valor en Diseño de Registro de Peso, Tensión Arterial
-*Incorporar altura en pantalla de Datos Médicos
+* Definir pantalla splash y pantalla onboarding
+* Corregir Fecha - Hora - Valor en Diseño de Registro de Peso, Tensión Arterial
+* Incorporar altura en pantalla de Datos Médicos
 
-*Revisar Diagrama de entidad-relación elaborados por Jime y Martín
+* Revisar Diagrama de entidad-relación elaborados por Jime y Martín
 
 Por hacer:
 Back: 
-*Sacar fotos, crear galería de imágenes y almacenar
-*Generar gráficos
-*Incorporar estilos 
+* Sacar fotos, crear galería de imágenes y almacenar
+* Generar gráficos
+* Incorporar estilos 
 
-*Próxima reunión: Lunes 25/09/23 - 22 hs.
+* Próxima reunión: Lunes 25/09/23 - 22 hs.
