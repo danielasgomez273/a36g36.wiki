@@ -144,7 +144,6 @@ Diseño:
 * Definir pantalla splash y pantalla onboarding
 * Corregir Fecha - Hora - Valor en Diseño de Registro de Peso, Tensión Arterial
 * Incorporar altura en pantalla de Datos Médicos
-
 * Revisar Diagrama de entidad-relación elaborados por Jime y Martín
 
 Por hacer:
@@ -154,3 +153,29 @@ Back:
 * Incorporar estilos 
 
 * Próxima reunión: Lunes 25/09/23 - 22 hs.
+
+## 25 de Septiembre de 2022
+### Daily #07 | Maximiliano, Martín, Daniel, David, Daniela, Jimena, Eduardo 
+
+Tiempo dedicado: 30 min
+Socialización de trabajos:
+
+Back:
+David, Maxi y Martín: 
+* Crud actualizado en apk
+
+Diseño:
+Jime:
+* Pantallas realizadas en Figma
+* Diagrama Entidad-Relación
+
+Testing
+Eduardo y Daniel:
+* Casos de prueba para la actividad de testing
+
+Por hacer:
+* Revisar casos de prueba, diagrama entidad-relación, mejorar estilos en la app
+* Actualizar IEEE830 y elaborar Retrospective Idea Board
+
+Próxima reunión:
+* Miércoles 27 de Septiembre 15hs 
