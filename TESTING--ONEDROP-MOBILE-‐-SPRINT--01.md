@@ -1,6 +1,6 @@
-En el corriente Sprint el grupo OneDrop Mobile debe planificar, al menos, 3 (tres) casos de prueba para la app a desarrollar en el proyecto.
+# Casos de Prueba
 
-## ****DOCUMENTACION TESTING****
+Consigna: En el corriente Sprint el grupo OneDrop Mobile debe planificar, al menos, 3 (tres) casos de prueba para la app a desarrollar en el proyecto.
 
 ***
 
@@ -23,7 +23,7 @@ En el corriente Sprint el grupo OneDrop Mobile debe planificar, al menos, 3 (tre
 
 ***
 
-De acuerdo a lo solicitado el grupo Onedrop Mobile presenta los siguientes casos de prueba llevados a cabo, teniendo en cuenta los parámetros arriba solicitados. 
+Se pueden consultar en el siguiente enlace, los casos de prueba planteados; 
 
 [Casos de Prueba - Sprint 1]( https://docs.google.com/document/d/16aqStcEIpKVakZQEexMP3xI0dZlYlcarfu15MfoDtR4/edit)
 
