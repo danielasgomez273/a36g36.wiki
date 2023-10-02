@@ -25,7 +25,7 @@ En el corriente Sprint el grupo OneDrop Mobile debe planificar, al menos, 3 (tre
 
 De acuerdo a lo solicitado el grupo Onedrop Mobile presenta los siguientes casos de prueba llevados a cabo, teniendo en cuenta los parámetros arriba solicitados. 
 
-[TESTING -ONEDROP MOBILE - SPRINT 01]( https://docs.google.com/document/d/16aqStcEIpKVakZQEexMP3xI0dZlYlcarfu15MfoDtR4/edit)
+[Casos de Prueba - Sprint 1]( https://docs.google.com/document/d/16aqStcEIpKVakZQEexMP3xI0dZlYlcarfu15MfoDtR4/edit)
 
 ***
 
