@@ -1,6 +1,6 @@
 Bienvenidos a la Bitácora de OneDrop 
 
-[Tablero de Presentación (próximamente....)](https://www.figma.com/file/YRtHHr7VPM9pSy9tvYDxei/OneDrop-APP-Draft?type=design&node-id=0-1&mode=design&t=2VEKd2TxlhiRcCjc-0)
+Tablero de Presentación (próximamente....)
 
 [Mapa de Sitio](https://drive.google.com/file/d/1gajBBlzgS9j7VQYBU2NIkjUyeZODSG2s/view?usp=sharing)
 
