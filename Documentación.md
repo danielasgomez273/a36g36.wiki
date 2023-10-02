@@ -3,10 +3,12 @@ En esta sección compartimos diferentes recursos utilizados para el trabajo del 
 # Organizacion/Trabajo en equipo: 
 
 [Tablero de Sprint Retrospectives](https://www.figma.com/file/LwKxIu4xbqhNmqQPZJAuxi/Retrospective-One-Drop-2023?type=whiteboard&node-id=0-1)
+[Tablero de Sprint Retrospectives - APP Mobile](https://www.figma.com/file/pmjt2TMmS1HNk2jInPRd8U/Retrospective-One-Drop-Mobile-App---2023?type=whiteboard&node-id=0-1&t=FqbdzaTX4vzXdON4-0)
 
 # Diseño UX/UI 
 
 [FigJam de Prototipado](https://www.figma.com/file/P8ddNqzvb3Y7mMRowuaC6e/Prototipado---OneDrop?type=whiteboard&node-id=0-1&t=Cj2sR7g6h6gcHpfC-0)
+[Figma de Diseño](https://www.figma.com/file/dB58vhbAfMUcd69yFqaLMC/OneDrop-MOBILE?type=design&node-id=0%3A1&mode=design&t=nbeeaaU1wUb1Rc0e-1)
 
 # Desarrollo de APP Mobile: 
 
