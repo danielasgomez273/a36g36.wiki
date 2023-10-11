@@ -10,7 +10,7 @@ Tablero de Presentación (próximamente....)
 
 [Arquitectura de Información](https://drive.google.com/file/d/18Ky65H6L9LkanCUMLtijY_49EA4skGF7/view?usp=sharing)
 
-[Tablero de Sprint Retrospective](https://www.figma.com/file/pmjt2TMmS1HNk2jInPRd8U/Retrospective-One-Drop-Mobile-App---2023?type=whiteboard&node-id=1208-1115&t=Zwdj30cjQlOoS1g9-0)
+[Tablero de Sprint Retrospective](https://www.figma.com/file/ZfpverBXow4xSbDdRhk9jG/Retrospective-One-Drop-Mobile-App---2023?type=whiteboard&node-id=0-1&t=fbH3cMLrQj2EbNDH-0)
 
 [Modelo Entidad Relacion ](https://drive.google.com/file/d/1c88TQF1gDqqG9oK0xNfYNfLuNUBj7e14/view?usp=sharing)
 
