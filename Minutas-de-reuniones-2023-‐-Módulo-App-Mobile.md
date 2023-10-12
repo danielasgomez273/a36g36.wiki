@@ -154,7 +154,7 @@ Back:
 
 * Próxima reunión: Lunes 25/09/23 - 22 hs.
 
-## 25 de Septiembre de 2022
+## 25 de Septiembre de 2023
 ### Daily #07 | Maximiliano, Martín, Daniel, David, Daniela, Jimena, Eduardo 
 
 Tiempo dedicado: 30 min
@@ -179,3 +179,15 @@ Por hacer:
 
 Próxima reunión:
 * Miércoles 27 de Septiembre 15hs 
+
+## 27 de Septiembre de 2023
+### Daily #08 | Maximiliano, Martín, Daniel, David, Daniela, Jimena, Eduardo: Revisión de Documentación 
+
+*IEE830: Actualizamos e hicimos correcciones para enfocarlo en la app. Hicimos comentarios en el doc.
+
+*Kanban: dividimos las US y TK por Sprint. David y Martin terminan de asignarlas. Cerramos el Sprint 0. 
+
+Repo grupal: quedaron actualizados 
+* Main; con carpeta maqueta 2022 y 2023 que tienen lo trabajado hasta el semestre pasado
+* Develop: con el código de la app mobile, que subió Martin 
+* Feature-style: en donde tenemos que trabajar la parte del diseño y estilo, antes de pasarla a 'Develop' 
