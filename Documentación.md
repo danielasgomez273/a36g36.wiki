@@ -25,7 +25,7 @@ ______________________________________________________________________________
 
 :small_orange_diamond: **FigJam de UX/UI**
 
-En éste [link](https://www.figma.com/file/P8ddNqzvb3Y7mMRowuaC6e/Prototipado---OneDrop?type=whiteboard&node-id=0-1&t=Cj2sR7g6h6gcHpfC-0) se puede acceder al tablero en donde resumimos el trabajo de diseño previo a comenzar a trabajar en el código de la app. Aquí encontraran wireframes de baja y media fidelidad, userflows y mapa de arquitectura de información. 
+En éste [link](https://www.figma.com/file/P8ddNqzvb3Y7mMRowuaC6e/Prototipado---OneDrop?type=whiteboard&node-id=0-1&t=Cj2sR7g6h6gcHpfC-0) se puede acceder al tablero en donde resumimos el trabajo de diseño previo a comenzar a trabajar en el código de la app. Aquí encontraran wireframes de baja y media fidelidad, [userflow](https://drive.google.com/drive/folders/1ANUXfuIqwwncvyIFUOdxqh51cRdqTU3o) y [mapa de arquitectura de información](https://drive.google.com/drive/folders/1ANUXfuIqwwncvyIFUOdxqh51cRdqTU3o). 
 
 :small_orange_diamond: **Figma de Diseño**
 
