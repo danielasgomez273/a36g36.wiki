@@ -12,7 +12,7 @@ Tablero de Presentación (próximamente....)
 
 [Tablero de Sprint Retrospective](https://www.figma.com/file/ZfpverBXow4xSbDdRhk9jG/Retrospective-One-Drop-Mobile-App---2023?type=whiteboard&node-id=0-1&t=fbH3cMLrQj2EbNDH-0)
 
-[Modelo Entidad Relacion ](https://www.figma.com/file/0f2UlsaGdyzMe3toTD9nGk/MODELO-ENTIDAD-RELACION-ONEDROP?type=design&mode=design&t=WOLJmuPGEcNbWzCJ-1)
+[Modelo Entidad Relacion](https://www.figma.com/file/0f2UlsaGdyzMe3toTD9nGk/MODELO-ENTIDAD-RELACION-ONEDROP?type=design&node-id=0%3A1&mode=design&t=zyMNqu7FQs8BO0nC-1)
 
-[Modelo Relacional](https://www.figma.com/file/KkkPGvnYyXotXuSsNcpnHi/MODELO-RELACIONAL-ONEDROP?type=design&mode=design&t=WOLJmuPGEcNbWzCJ-1)
+[Modelo Relacional](https://www.figma.com/file/KkkPGvnYyXotXuSsNcpnHi/MODELO-RELACIONAL-ONEDROP?type=design&mode=design&t=zyMNqu7FQs8BO0nC-1)
 
