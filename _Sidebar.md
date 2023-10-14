@@ -1,6 +1,5 @@
 * [Home](https://github.com/danielasgomez273/a36g36/wiki)
 * [Integrantes del grupo](https://github.com/danielasgomez273/a36g36/wiki/Integrantes-del-grupo)
-* [Especificación de requisitos de software](https://github.com/danielasgomez273/a36g36/wiki/Especificaci%C3%B3n-de-requisitos-de-software)
 * [Minutas de reuniones](https://github.com/danielasgomez273/a36g36/wiki/Minutas-de-reuniones)
   * [Minutas de reuniones 2022 ‐ Primeros pasos](https://github.com/danielasgomez273/a36g36/wiki/Minutas-de-reuniones-2022-%E2%80%90-Primeros-pasos)
   * [Minutas de reuniones 2023 - Módulo E‐commerce](https://github.com/danielasgomez273/a36g36/wiki/Minutas-de-reuniones-2023-%E2%80%90-M%C3%B3dulo-E%E2%80%90commerce)
