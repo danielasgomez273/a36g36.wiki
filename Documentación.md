@@ -31,7 +31,7 @@ En éste [link](https://www.figma.com/file/P8ddNqzvb3Y7mMRowuaC6e/Prototipado---
 
 En este [link](https://www.figma.com/file/dB58vhbAfMUcd69yFqaLMC/OneDrop-MOBILE?type=design&node-id=0%3A1&mode=design&t=nbeeaaU1wUb1Rc0e-1) mostramos el design file en donde trabajamos los wireframes de media fidelidad. 
 
-small_orange_diamond: **Prototipado**
+:small_orange_diamond: **Prototipado**
 
 En este [link](https://www.figma.com/proto/dB58vhbAfMUcd69yFqaLMC/OneDrop-MOBILE---Wireframes-MEDIA-fidelidad?node-id=212-23&starting-point-node-id=212%3A23) mostramos el prototipo final. 
 
