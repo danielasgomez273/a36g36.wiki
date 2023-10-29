@@ -37,7 +37,7 @@ Consigna: Eje Temático N° 2 - Grabación de caso de prueba con la extensión  
 ***
 Se puede consultar en el siguiente enlace;
 
-[Casos de Prueba Selenium]( https://drive.google.com/file/d/1UqqfDNASg-h8IzrD-50BEmq76fB61fcm/view?usp=sharing)
+[Casos de Prueba Selenium](https://drive.google.com/file/d/1UqqfDNASg-h8IzrD-50BEmq76fB61fcm/view?usp=sharing)
 
 ***
 
