@@ -30,3 +30,15 @@ Se pueden consultar en el siguiente enlace, los casos de prueba planteados;
 ***
 
 ***
+Consigna: Eje Temático N° 2 - Grabación de caso de prueba con la extensión  ****SELENIUM IDE****
+
+• En el corriente Sprint, el grupo OneDrop Mobile debe tomar como base el documento Modulo 1.3 - Práctica primer Caso de Prueba Caja Negra -  y realizar un test de una página web utilizando Selenium IDE.
+
+***
+Se puede consultar en el siguiente enlace;
+
+[Casos de Prueba Selenium]( https://drive.google.com/file/d/1UqqfDNASg-h8IzrD-50BEmq76fB61fcm/view?usp=sharing)
+
+***
+
+***
