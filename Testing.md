@@ -39,7 +39,7 @@ Se puede consultar en el siguiente enlace;
 
 [Caso de Prueba Selenium](https://drive.google.com/file/d/1UqqfDNASg-h8IzrD-50BEmq76fB61fcm/view?usp=sharing)
 
-[Accesibilidad](https://drive.google.com/file/d/1Kz5yE8k1a5r-ZODLEFtqx5X3iR3duI6e/view?usp=drive_link)
+[Accesibilidad](https://drive.google.com/file/d/17M2WrLVBim0xMKpUVu3JetE_dQj_6_d6/view?usp=drive_link)
 
 ***
 
